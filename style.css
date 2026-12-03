@@ -1,0 +1,147 @@
+body {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #eef4fa;
+    color: #293340;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.site-title {
+    margin: 0;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+h1, h2, h3, .site-title {
+    color: #24466b;
+}
+
+/* Menu and links */
+nav {
+    background-color: #24466b;
+}
+
+a {
+    color: #24466b;
+}
+
+nav a {
+    display: inline-block;
+    padding: 12px 16px;
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover,
+nav a[aria-current="page"] {
+    background-color: #17314f;
+    text-decoration: underline;
+}
+
+a:focus {
+    outline: 2px solid #24466b;
+    outline-offset: 2px;
+}
+
+nav a:focus {
+    outline-color: white;
+    outline-offset: -4px;
+}
+
+/* Content boxes and columns */
+.panel {
+    margin: 20px 0;
+    padding: 20px;
+    border: 1px solid #bdcad7;
+    background-color: white;
+}
+
+.row {
+    display: flex;
+    gap: 20px;
+}
+
+.row > * {
+    flex: 1;
+    min-width: 0;
+}
+
+.draft-text {
+    min-height: 150px;
+    margin: 0;
+    padding: 15px;
+    border: 1px dashed #637b94;
+    background-color: #f3f7fb;
+}
+
+/* Photos */
+figure {
+    margin: 0;
+}
+
+.car-photo {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 420px;
+    object-fit: contain;
+}
+
+figcaption {
+    font-size: 16px;
+}
+
+/* Small screens */
+@media (max-width: 650px) {
+    body {
+        padding: 15px;
+    }
+
+    nav a {
+        display: block;
+    }
+
+    .row {
+        flex-direction: column;
+    }
+}
+
+/* Printing */
+@media print {
+    body {
+        max-width: none;
+        padding: 0;
+        background-color: white;
+        color: black;
+        font-size: 12pt;
+    }
+
+    nav {
+        display: none;
+    }
+
+    h1, h2, h3, .site-title, a {
+        color: black;
+    }
+
+    .row {
+        display: block;
+    }
+
+    .panel, .draft-text {
+        min-height: 0;
+        background-color: white;
+        border-color: black;
+    }
+
+    .car-photo {
+        height: 140px;
+    }
+
+    figure {
+        break-inside: avoid;
+    }
+}
